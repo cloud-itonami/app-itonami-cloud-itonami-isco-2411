@@ -1,0 +1,90 @@
+{
+  "ontologyRid": "ri.ontology.main.ontology.cloud-itonami-app-itonami-cloud-itonami-isco-241-v1",
+  "ontologyApiName": "cloudItonamiAppItonamiCloudItonamiIsco2411",
+  "ontologySha256": "8d2b0e3473ad6dbd4f1d70fe6c8c64733cad8287846c0b73f39d81a2a8605509",
+  "ontologyMetadataSha256": "97fdf04948fb0127830d75c8b0722bfbaced44b9872e487fb4f30daecca5b043",
+  "sdkTreeSha256": "460522ab34d67195d05481637a9698c8eeaabde19a5ff5f0f364a7135e59e8a2",
+  "fileCount": 20,
+  "files": [
+    {
+      "path": "sdk/OntologyMetadata.ts",
+      "sha256": "f29cd41c1ad42b83022e740dbef4814364538e1c425310d0c52f82b4cd26fe7a"
+    },
+    {
+      "path": "sdk/index.ts",
+      "sha256": "772c3615972d189421406f74d732a0c10715c2e9ee69aa8d7d8fa56aa314c402"
+    },
+    {
+      "path": "sdk/ontology/actions.ts",
+      "sha256": "58cf983cbf2fef9a719490ac2d89b85d658780cf801072b5e38b2769531e9441"
+    },
+    {
+      "path": "sdk/ontology/actions/assignRobotTask.ts",
+      "sha256": "70e5f17bdafb075fd0abc8b2378f4037d8ee4686b8ee0bf335adedbeb054f99b"
+    },
+    {
+      "path": "sdk/ontology/actions/governorApproveEntry.ts",
+      "sha256": "f919fc03a7768dd799fb37bcb72ccf0c80a6c40c6fd4c15e406ef50cf32a9a45"
+    },
+    {
+      "path": "sdk/ontology/actions/prepareTaxFiling.ts",
+      "sha256": "77ba1c69ec5447e4b5659465028d6a73e5b73900a49df07fef1899eaeb7c4f3a"
+    },
+    {
+      "path": "sdk/ontology/actions/proposeLedgerEntry.ts",
+      "sha256": "144831a54722097417929ec60d9d093fed567bf2017527f2a7fc0ccede8e4d5d"
+    },
+    {
+      "path": "sdk/ontology/actions/scanReceiptDocument.ts",
+      "sha256": "d43bd05735d3805d8a7d7876e0ff315e311690f6eab688ae7044c3bd9c32bf00"
+    },
+    {
+      "path": "sdk/ontology/actions/submitTaxFiling.ts",
+      "sha256": "0134b689aa49a7cdd5f4a815b08ab2329a7910d36cbcc39eb15297b880837385"
+    },
+    {
+      "path": "sdk/ontology/agents.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "sdk/ontology/interfaces.ts",
+      "sha256": "880015bae18831f601d8d4b2bac91a534e2cc2b1b79c6e75658dbf90cf86e3b5"
+    },
+    {
+      "path": "sdk/ontology/interfaces/DomainGovernedArtifact.ts",
+      "sha256": "7d81958ac8231ab9a277ed86993f6a4a0f2b7605535838f5343ea6064aba14d4"
+    },
+    {
+      "path": "sdk/ontology/objects.ts",
+      "sha256": "e126e1cd1d4f02803fe9a51490dc2eb7c0e127376c989945fbf9dae157adb677"
+    },
+    {
+      "path": "sdk/ontology/objects/AuditLedgerRecord.ts",
+      "sha256": "aec55dda190ed015fbfb4d0e9c116a6cb4176629db14f160c388cc030c3867b0"
+    },
+    {
+      "path": "sdk/ontology/objects/LedgerEntry.ts",
+      "sha256": "b3b38a1df82c158655b7f1672b9eea0fee0d3c0e3f7483dc1768ce6b407f3f72"
+    },
+    {
+      "path": "sdk/ontology/objects/PracticeEngagement.ts",
+      "sha256": "4d0bbac0a07fdba259b56b82cccd40f1579cb04b1f6c7d252410be8a91dcb6e2"
+    },
+    {
+      "path": "sdk/ontology/objects/ReceiptDocument.ts",
+      "sha256": "c9c799d74536925c7a52fa89b8442a66561bc73d7e88f1416aa3645c5187e800"
+    },
+    {
+      "path": "sdk/ontology/objects/RobotTaskAssignment.ts",
+      "sha256": "73d09dd68449e110519f090ae558d22584e5e3f526c2c2f6a9783a4675432817"
+    },
+    {
+      "path": "sdk/ontology/objects/TaxFilingRecord.ts",
+      "sha256": "8b7312d74a99163cf55b10f68f4622eacc7fd038150dad65ecfca91ab8341578"
+    },
+    {
+      "path": "sdk/ontology/queries.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    }
+  ]
+}
