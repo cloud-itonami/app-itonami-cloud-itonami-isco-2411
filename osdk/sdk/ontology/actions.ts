@@ -1,6 +1,3 @@
-export { assignRobotTask } from './actions/assignRobotTask.js';
-export { governorApproveEntry } from './actions/governorApproveEntry.js';
-export { prepareTaxFiling } from './actions/prepareTaxFiling.js';
-export { proposeLedgerEntry } from './actions/proposeLedgerEntry.js';
-export { scanReceiptDocument } from './actions/scanReceiptDocument.js';
-export { submitTaxFiling } from './actions/submitTaxFiling.js';
+export { confirmTaxonomyScheme } from './actions/confirmTaxonomyScheme.js';
+export { recordCrosswalkEdge } from './actions/recordCrosswalkEdge.js';
+export { registerConceptNode } from './actions/registerConceptNode.js';

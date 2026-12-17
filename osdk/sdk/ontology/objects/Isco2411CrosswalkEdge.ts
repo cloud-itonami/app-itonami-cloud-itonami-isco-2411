@@ -1,7 +1,7 @@
 import type { PropertyDef as $PropertyDef } from '@osdk/client';
 import { $osdkMetadata } from '../../OntologyMetadata.js';
 import type { $ExpectedClientVersion } from '../../OntologyMetadata.js';
-import type { LedgerEntry } from './LedgerEntry.js';
+import type { Isco2411ConceptNode } from './Isco2411ConceptNode.js';
 import type {
   PropertyKeys as $PropertyKeys,
   ObjectTypeDefinition as $ObjectTypeDefinition,
@@ -15,44 +15,40 @@ import type {
   SingleLinkAccessor as $SingleLinkAccessor,
 } from '@osdk/client';
 
-export namespace AuditLedgerRecord {
+export namespace Isco2411CrosswalkEdge {
   export type PropertyKeys =
-    | 'actionDescription'
-    | 'actorIdentity'
-    | 'auditId'
+    | 'canonicalTargetId'
+    | 'conceptNodeId'
     | 'createdAt'
-    | 'decisionOutcome'
+    | 'crosswalkEdgeId'
     | 'egressPermitted'
     | 'executionMode'
     | 'governanceStatus'
-    | 'isImmutable'
-    | 'recordedTimestamp'
+    | 'mappingRelation'
+    | 'ontologyVerificationState'
+    | 'repositoryAnchorId'
+    | 'targetConceptCode'
+    | 'targetSchemeCode'
     | 'updatedAt'
     | 'validationDigest';
 
   export interface Links {
-    readonly ledgerEntries: LedgerEntry.ObjectSet;
+    readonly sourceConcept: $SingleLinkAccessor<Isco2411ConceptNode>;
   }
 
   export interface Props {
     /**
      *   property status: active
      *
-     *   display name: 'ActionDescription'
+     *   display name: 'CanonicalTargetId'
      */
-    readonly actionDescription: $PropType['string'] | undefined;
+    readonly canonicalTargetId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'ActorIdentity'
+     *   display name: 'ConceptNodeId'
      */
-    readonly actorIdentity: $PropType['string'] | undefined;
-    /**
-     *   property status: active
-     *
-     *   display name: 'AuditId'
-     */
-    readonly auditId: $PropType['string'];
+    readonly conceptNodeId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -62,9 +58,9 @@ export namespace AuditLedgerRecord {
     /**
      *   property status: active
      *
-     *   display name: 'DecisionOutcome'
+     *   display name: 'CrosswalkEdgeId'
      */
-    readonly decisionOutcome: $PropType['string'] | undefined;
+    readonly crosswalkEdgeId: $PropType['string'];
     /**
      *   property status: active
      *
@@ -86,15 +82,33 @@ export namespace AuditLedgerRecord {
     /**
      *   property status: active
      *
-     *   display name: 'IsImmutable'
+     *   display name: 'MappingRelation'
      */
-    readonly isImmutable: $PropType['boolean'] | undefined;
+    readonly mappingRelation: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'RecordedTimestamp'
+     *   display name: 'OntologyVerificationState'
      */
-    readonly recordedTimestamp: $PropType['timestamp'] | undefined;
+    readonly ontologyVerificationState: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'RepositoryAnchorId'
+     */
+    readonly repositoryAnchorId: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'TargetConceptCode'
+     */
+    readonly targetConceptCode: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'TargetSchemeCode'
+     */
+    readonly targetSchemeCode: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -110,35 +124,35 @@ export namespace AuditLedgerRecord {
   }
   export type StrictProps = Props;
 
-  export interface ObjectSet extends $ObjectSet<AuditLedgerRecord, AuditLedgerRecord.ObjectSet> {}
+  export interface ObjectSet extends $ObjectSet<Isco2411CrosswalkEdge, Isco2411CrosswalkEdge.ObjectSet> {}
 
   export type OsdkInstance<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof AuditLedgerRecord.Props = keyof AuditLedgerRecord.Props,
-  > = $Osdk.Instance<AuditLedgerRecord, OPTIONS, K>;
+    K extends keyof Isco2411CrosswalkEdge.Props = keyof Isco2411CrosswalkEdge.Props,
+  > = $Osdk.Instance<Isco2411CrosswalkEdge, OPTIONS, K>;
 
   /** @deprecated use OsdkInstance */
   export type OsdkObject<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof AuditLedgerRecord.Props = keyof AuditLedgerRecord.Props,
+    K extends keyof Isco2411CrosswalkEdge.Props = keyof Isco2411CrosswalkEdge.Props,
   > = OsdkInstance<OPTIONS, K>;
 }
 
-export interface AuditLedgerRecord extends $ObjectTypeDefinition {
+export interface Isco2411CrosswalkEdge extends $ObjectTypeDefinition {
   osdkMetadata: typeof $osdkMetadata;
   type: 'object';
-  apiName: 'AuditLedgerRecord';
-  primaryKeyApiName: 'auditId';
+  apiName: 'Isco2411CrosswalkEdge';
+  primaryKeyApiName: 'crosswalkEdgeId';
   primaryKeyType: 'string';
   __DefinitionMetadata?: {
-    objectSet: AuditLedgerRecord.ObjectSet;
-    props: AuditLedgerRecord.Props;
-    linksType: AuditLedgerRecord.Links;
-    strictProps: AuditLedgerRecord.StrictProps;
-    requiredProps: 'auditId';
-    apiName: 'AuditLedgerRecord';
-    description: 'An immutable audit trail entry recording every governor decision and actor action.';
-    displayName: 'Audit Ledger Record';
+    objectSet: Isco2411CrosswalkEdge.ObjectSet;
+    props: Isco2411CrosswalkEdge.Props;
+    linksType: Isco2411CrosswalkEdge.Links;
+    strictProps: Isco2411CrosswalkEdge.StrictProps;
+    requiredProps: 'crosswalkEdgeId';
+    apiName: 'Isco2411CrosswalkEdge';
+    description: 'Deterministic typed crosswalk link connecting ISCO-2411 concepts to external registries.';
+    displayName: 'ISCO-2411 Crosswalk Edge';
     icon: {
       type: 'blueprint';
       color: '#2D72D2';
@@ -146,36 +160,30 @@ export interface AuditLedgerRecord extends $ObjectTypeDefinition {
     };
     implements: [];
     interfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     inverseInterfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     links: {
-      ledgerEntries: $ObjectMetadata.Link<LedgerEntry, true>;
+      sourceConcept: $ObjectMetadata.Link<Isco2411ConceptNode, false>;
     };
     pluralDisplayName: '';
-    primaryKeyApiName: 'auditId';
+    primaryKeyApiName: 'crosswalkEdgeId';
     primaryKeyType: 'string';
     properties: {
       /**
        *   property status: active
        *
-       *   display name: 'ActionDescription'
+       *   display name: 'CanonicalTargetId'
        */
-      actionDescription: $PropertyDef<'string', 'nullable', 'single'>;
+      canonicalTargetId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'ActorIdentity'
+       *   display name: 'ConceptNodeId'
        */
-      actorIdentity: $PropertyDef<'string', 'nullable', 'single'>;
-      /**
-       *   property status: active
-       *
-       *   display name: 'AuditId'
-       */
-      auditId: $PropertyDef<'string', 'non-nullable', 'single'>;
+      conceptNodeId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -185,9 +193,9 @@ export interface AuditLedgerRecord extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'DecisionOutcome'
+       *   display name: 'CrosswalkEdgeId'
        */
-      decisionOutcome: $PropertyDef<'string', 'nullable', 'single'>;
+      crosswalkEdgeId: $PropertyDef<'string', 'non-nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -209,15 +217,33 @@ export interface AuditLedgerRecord extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'IsImmutable'
+       *   display name: 'MappingRelation'
        */
-      isImmutable: $PropertyDef<'boolean', 'nullable', 'single'>;
+      mappingRelation: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'RecordedTimestamp'
+       *   display name: 'OntologyVerificationState'
        */
-      recordedTimestamp: $PropertyDef<'timestamp', 'nullable', 'single'>;
+      ontologyVerificationState: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'RepositoryAnchorId'
+       */
+      repositoryAnchorId: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'TargetConceptCode'
+       */
+      targetConceptCode: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'TargetSchemeCode'
+       */
+      targetSchemeCode: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -231,21 +257,21 @@ export interface AuditLedgerRecord extends $ObjectTypeDefinition {
        */
       validationDigest: $PropertyDef<'string', 'nullable', 'single'>;
     };
-    rid: 'ri.AuditLedgerRecord';
+    rid: 'ri.Isco2411CrosswalkEdge';
     status: 'ACTIVE';
-    titleProperty: 'auditId';
+    titleProperty: 'crosswalkEdgeId';
     type: 'object';
     visibility: undefined;
   };
 }
 
-export const AuditLedgerRecord = {
+export const Isco2411CrosswalkEdge = {
   type: 'object',
-  apiName: 'AuditLedgerRecord',
+  apiName: 'Isco2411CrosswalkEdge',
   osdkMetadata: $osdkMetadata,
-  primaryKeyApiName: 'auditId',
+  primaryKeyApiName: 'crosswalkEdgeId',
   primaryKeyType: 'string',
   internalDoNotUseMetadata: {
-    rid: 'ri.AuditLedgerRecord',
+    rid: 'ri.Isco2411CrosswalkEdge',
   },
-} satisfies AuditLedgerRecord & { internalDoNotUseMetadata: { rid: string } } as AuditLedgerRecord;
+} satisfies Isco2411CrosswalkEdge & { internalDoNotUseMetadata: { rid: string } } as Isco2411CrosswalkEdge;
